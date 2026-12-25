@@ -10,7 +10,7 @@ client=OpenAI(
 
 response=client.embeddings.create(
     model="nomic-embed-text",
-    input="I am a good Boy"
+    input=["I am a good Boy","Running the game"]
 )
 
-print(response)
+print(len(response.data[1].embedding))

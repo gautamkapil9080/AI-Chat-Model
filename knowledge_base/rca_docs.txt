@@ -1,0 +1,102 @@
+TECHNOVA SOLUTIONS - ROOT CAUSE ANALYSIS DOCUMENTATION
+
+Department: Engineering and Operations
+
+1. What is Root Cause Analysis?
+Root Cause Analysis (RCA) is a structured method used to identify the actual reason behind a problem or system failure.
+
+The purpose of RCA is to prevent the same problem from happening again.
+
+2. RCA Process
+
+Step 1: Identify the Problem
+Clearly describe what happened and which services were affected.
+
+Step 2: Collect Evidence
+Collect application logs, server metrics, error messages, and user reports.
+
+Step 3: Identify Possible Causes
+Investigate recent deployments, configuration changes, infrastructure problems, and database failures.
+
+Step 4: Find the Root Cause
+Use techniques such as the Five Whys method and timeline analysis.
+
+Step 5: Implement Corrective Actions
+Fix the underlying issue and restore normal operations.
+
+Step 6: Prevent Recurrence
+Introduce monitoring, automated tests, alerts, and documentation.
+
+3. Example Incident: API Service Outage
+
+Incident ID: INC-101
+Date: 10 November 2026
+Affected Service: Customer API
+Severity: High
+
+Problem:
+Users received HTTP 500 errors while accessing the customer API.
+
+Root Cause:
+A database connection pool configuration was incorrectly changed during deployment.
+
+Impact:
+Customers experienced intermittent API failures.
+
+Resolution:
+The previous database connection configuration was restored.
+
+Preventive Actions:
+- Add deployment configuration validation.
+- Introduce database connection monitoring.
+- Require configuration review before production deployment.
+
+4. Example Incident: Slow Application Response
+
+Incident ID: INC-102
+Affected Service: Employee Portal
+
+Problem:
+The employee portal was responding slowly.
+
+Root Cause:
+A database query was retrieving unnecessary records without proper pagination.
+
+Resolution:
+Database queries were optimized and pagination was implemented.
+
+Preventive Actions:
+- Monitor slow database queries.
+- Add query performance tests.
+- Review database indexing.
+
+5. Five Whys Method
+
+The Five Whys method repeatedly asks why a problem occurred.
+
+Example:
+Problem: Application crashed.
+
+Why 1: Memory usage became too high.
+Why 2: Too many objects remained in memory.
+Why 3: A background process was not releasing resources.
+Why 4: Resource cleanup was missing.
+Why 5: The cleanup requirement was not included in code review.
+
+Root Cause:
+Missing resource cleanup in the background process.
+
+6. RCA Report Requirements
+Every RCA report must contain:
+- Incident ID
+- Incident date
+- Problem description
+- Business impact
+- Root cause
+- Resolution
+- Preventive actions
+- Responsible team
+
+7. Contact
+For incident management:
+engineering@technova.example
